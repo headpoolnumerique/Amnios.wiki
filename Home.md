@@ -8,8 +8,8 @@ This project uses the video game medium to co-create a narrative and aesthetic e
 
 ## Organisation of the wiki
 0. [Application process](https://github.com/HudHEAD/Bourgeonsdexile/wiki/0.-Application-process) Documentation and information on the HES-SO application process
-1. [General documentation](1.-General documentation) General documentation on the project, its structure and components.
-2. [https://github.com/HudHEAD/Bourgeonsdexile/wiki/2.-Participation-and-data-collection-process-%5BHEdS%5D](2.-Participation and data collection process) information about the participation process, workshops, and data collection.
-3. [Narrations urbaines](3.-Narrations-urbaines) fait référence au processus de conception des cartographies sensibles. Assemblées sur la base des modèles 3D, du matériel photographique et sonore, ces dernières suggère une approche de la ville à partir de la petite échelle, et des destins d'anonymes.
+1. [General documentation](https://github.com/HudHEAD/Bourgeonsdexile/wiki/1.-General-information) General documentation on the project, its structure and components.
+2. [Participation and data collection process](https://github.com/HudHEAD/Bourgeonsdexile/wiki/2.-Participation-and-data-collection-process-%5BHEdS%5D) information about the participation process, workshops, and data collection.
+3. [Game Design & Coding](https://github.com/HudHEAD/Bourgeonsdexile/wiki/3.-Game-Design-&-Coding-%5BHEAD%5D) fait référence au processus de conception des cartographies sensibles. Assemblées sur la base des modèles 3D, du matériel photographique et sonore, ces dernières suggère une approche de la ville à partir de la petite échelle, et des destins d'anonymes.
 4. [Références](4.-Références) rassembles une base de données d'autres projets développés à Bukavu, ainsi que des exemples de cartographies, tant du point de vue visuel que conceptuel.
 5. [References & Bibliography](5.-References & Bibliography) contient l'ensemble de la documentation fondamentale pour la construction du projet.
