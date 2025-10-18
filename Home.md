@@ -12,4 +12,5 @@ This project uses the video game medium to co-create a narrative and aesthetic e
 2. [Participation and data collection process](https://github.com/HudHEAD/Bourgeonsdexile/wiki/2.-Participation-and-data-collection-process-%5BHEdS%5D) information about the participation process, workshops, and data collection.
 3. [Game Design & Coding](https://github.com/HudHEAD/Bourgeonsdexile/wiki/3.-Game-Design-&-Coding-%5BHEAD%5D) Information about the game design and system programming.
 4. [Video game Art](https://github.com/HudHEAD/Bourgeonsdexile/wiki/4.-Video-game-Art) Information on the development of game art.
-5. [References & Bibliography](https://github.com/HudHEAD/Bourgeonsdexile/wiki/5.-References-&-bibliography) Academic bibliography of the project and references for the design of the video game.
+5. [Production](https://github.com/HudHEAD/Bourgeonsdexile/wiki/5.-Production) Project planning and schedule
+6. [References & Bibliography](https://github.com/HudHEAD/Bourgeonsdexile/wiki/5.-References-&-bibliography) Academic bibliography of the project and references for the design of the video game.
