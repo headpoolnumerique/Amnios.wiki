@@ -7,7 +7,7 @@ This project uses the video game medium to co-create a narrative and aesthetic e
 
 
 ## Organisation of the wiki
-0. [Application process](0.-Application process) Documentation and information on the HES-SO application process
+0. [Application process](https://github.com/HudHEAD/Bourgeonsdexile/wiki/0.-Application-process) Documentation and information on the HES-SO application process
 1. [General documentation](1.-General documentation) General documentation on the project, its structure and components.
 2. [https://github.com/HudHEAD/Bourgeonsdexile/wiki/2.-Participation-and-data-collection-process-%5BHEdS%5D](2.-Participation and data collection process) information about the participation process, workshops, and data collection.
 3. [Narrations urbaines](3.-Narrations-urbaines) fait référence au processus de conception des cartographies sensibles. Assemblées sur la base des modèles 3D, du matériel photographique et sonore, ces dernières suggère une approche de la ville à partir de la petite échelle, et des destins d'anonymes.
