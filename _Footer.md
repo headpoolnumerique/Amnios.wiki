@@ -1,0 +1,2 @@
+Brushes used:
+https://hessoit-my.sharepoint.com/:f:/r/personal/aida_navarro_hes-so_ch/Documents/bourgeons%20d%27exil/[Brushes](https://hessoit-my.sharepoint.com/:f:/r/personal/aida_navarro_hes-so_ch/Documents/bourgeons%20d%27exil/Brushes?csf=1&web=1&e=N4zvQj)?csf=1&web=1&e=N4zvQj
